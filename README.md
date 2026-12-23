@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vincenzo-esposit0.github.io/AvatarMarket/"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-open-ff7a2f?style=for-the-badge"></a>
+  <a href="https://esposito-vincenzo.it/AvatarMarket/"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-open-ff7a2f?style=for-the-badge"></a>
   <img alt="Solidity" src="https://img.shields.io/badge/Solidity-0.5.16-363636?style=for-the-badge&logo=solidity">
   <img alt="ethers.js" src="https://img.shields.io/badge/ethers.js-v6-2535a0?style=for-the-badge">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-4c9ff0?style=for-the-badge">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vincenzo-esposit0.github.io/AvatarMarket/">
+  <a href="https://esposito-vincenzo.it/AvatarMarket/">
     <img src="docs/images/market.jpg" alt="Avatar Market — marketplace view" width="900">
   </a>
 </p>
